@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的私人日志</title>
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📝 我的私人日志本</h1>
+      <div class="header-actions">
+        <button class="btn secondary" onclick="logout()">退出登录</button>
+        <button class="btn secondary" onclick="toIndexPage()">返回主页</button>
+        <a href="about.html" class="btn link">关于</a>
+      </div>
+    </header>
+
+    <!-- 发布日志模块 -->
+    <div class="card" id="publish-card">
+      <h2>发布新日志</h2>
+      <form id="log-form" onsubmit="publishLog(); return false;">
+        <div class="form-group">
+          <label for="log-title">日志标题</label>
+          <input type="text" id="log-title" placeholder="请输入日志标题（如：今日心情）" required>
+        </div>
+        <div class="form-group">
+          <label for="log-content">日志内容</label>
+          <textarea id="log-content" rows="6" placeholder="请输入日志内容（记录你的生活...）" required></textarea>
+        </div>
+        <button type="submit" class="btn primary">发布日志</button>
+      </form>
+    </div>
+
+    <!-- 日志列表模块 -->
+    <div class="card" id="logs-card">
+      <h2>我的日志列表</h2>
+      <div id="log-list" class="log-list">
+        <!-- 日志项由JS动态渲染 -->
+        <p class="empty-tips">暂无日志，快去发布第一条吧！</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="static/js/auth.js"></script>
+  <script src="static/js/log.js"></script>
+</body>
+</html>

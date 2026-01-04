@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的私人空间 - 登录</title>
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>✨ 我的私人空间</h1>
+      <p>记录生活，留存美好</p>
+    </header>
+
+    <!-- 登录模块 -->
+    <div class="card" id="login-card">
+      <h2>用户登录</h2>
+      <div class="form-group">
+        <label for="login-username">用户名</label>
+        <input type="text" id="login-username" placeholder="请输入注册的用户名" required>
+      </div>
+      <div class="form-group">
+        <label for="login-password">密码</label>
+        <input type="password" id="login-password" placeholder="请输入密码" required>
+      </div>
+      <button class="btn primary" onclick="login()">登录</button>
+      <p class="tips">还没有账号？<span onclick="switchToRegister()" class="link">立即注册</span></p>
+    </div>
+
+    <!-- 注册模块（默认隐藏） -->
+    <div class="card" id="register-card" style="display: none;">
+      <h2>用户注册</h2>
+      <div class="form-group">
+        <label for="reg-username">用户名</label>
+        <input type="text" id="reg-username" placeholder="请设置用户名（至少3位）" required>
+      </div>
+      <div class="form-group">
+        <label for="reg-password">密码</label>
+        <input type="password" id="reg-password" placeholder="请设置密码" required>
+      </div>
+      <button class="btn primary" onclick="register()">注册</button>
+      <p class="tips">已有账号？<span onclick="switchToLogin()" class="link">立即登录</span></p>
+    </div>
+
+    <!-- 登录后展示区（默认隐藏） -->
+    <div class="card" id="user-card" style="display: none;">
+      <h2>欢迎回来，<span id="username-show"></span>！</h2>
+      <button class="btn primary" onclick="toLogPage()">进入日志页</button>
+      <button class="btn secondary" onclick="logout()">退出登录</button>
+    </div>
+  </div>
+
+  <script src="static/js/auth.js"></script>
+</body>
+</html>

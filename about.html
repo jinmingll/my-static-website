@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 - 我的私人空间</title>
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>ℹ️ 关于本网站</h1>
+      <div class="header-actions">
+        <button class="btn secondary" onclick="toLogPage()">返回日志页</button>
+        <button class="btn secondary" onclick="logout()">退出登录</button>
+      </div>
+    </header>
+
+    <div class="card">
+      <h2>功能说明</h2>
+      <ul>
+        <li>本地注册/登录：数据存储在浏览器本地（LocalStorage）</li>
+        <li>日志管理：发布、查看、删除个人日志</li>
+        <li>数据安全：仅本地可见，清空浏览器缓存会丢失</li>
+      </ul>
+      <h2>技术栈</h2>
+      <p>HTML + CSS + JavaScript（纯前端静态化）</p>
+    </div>
+  </div>
+
+  <script src="static/js/auth.js"></script>
+</body>
+</html>
